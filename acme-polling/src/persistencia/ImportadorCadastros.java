@@ -11,6 +11,7 @@ import dados.Governador;
 import dados.Localidade;
 import dados.Partido;
 import dados.Presidente;
+import dados.SituacaoCandidato;
 import dados.TipoLocalidade;
 import excecoes.CadastroException;
 import excecoes.DadosInvalidosException;
@@ -130,6 +131,7 @@ public class ImportadorCadastros {
                     throw new DadosInvalidosException("Tipo de candidato inválido: " + tipo + ".");
                 }
 
+                candidato.alterarSituacao(SituacaoCandidato.ELEGIVEL);
                 candidatos.cadastrar(candidato);
 
             } catch (CadastroException | IllegalArgumentException e) {
