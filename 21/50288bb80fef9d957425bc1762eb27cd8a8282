@@ -1,0 +1,30 @@
+acme-polling/src/Main.java
+  h_2849cb93634046 1-2,8-17,19
+acme-polling/src/aplicacao/AppACMEPolling.java
+  h_2849cb93634046 3-10,13-94
+acme-polling/src/gui/JanelaPrincipal.java
+  h_2849cb93634046 3-9,11-149
+acme-polling/src/gui/PainelAlterarCandidato.java
+  h_2849cb93634046 3-9,11-95
+acme-polling/src/gui/PainelCandidato.java
+  h_2849cb93634046 3-10,13-106
+acme-polling/src/gui/PainelLocalidade.java
+  h_2849cb93634046 3-9,12-56
+acme-polling/src/gui/PainelPartido.java
+  h_2849cb93634046 3-8,11-41
+acme-polling/src/gui/PainelRelatorio.java
+  h_2849cb93634046 3-11,13-202
+acme-polling/src/gui/PainelVoto.java
+  h_2849cb93634046 3-12,15-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2150288bb80fef9d957425bc1762eb27cd8a8282",
+  "prompts": {},
+  "humans": {
+    "h_2849cb93634046": {
+      "author": "Daniel Gallardo <not_daniel@eaportal.org>"
+    }
+  }
+}
